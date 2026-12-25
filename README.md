@@ -312,7 +312,7 @@ const sandhiya = {
 
 <div align="center">
 
-<img width="95%" src="https://ghchart.rshah.org/00B4D8/sandhiya-s86" alt="Sandhiya's Contribution Chart" />
+<img width="95%" src="https://ghchart.rshah.org/39d353/sandhiya-s86" alt="Sandhiya's Contribution Chart" />
 
 </div>
 
@@ -339,10 +339,6 @@ const sandhiya = {
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandhiya-s86/sandhiya-s86/output/github-snake.svg" />
   <img alt="Snake animation eating the GitHub contribution graph" src="https://raw.githubusercontent.com/sandhiya-s86/sandhiya-s86/output/github-snake-dark.svg" />
 </picture>
-
-<br/>
-
-<img alt="Ocean-themed snake animation" src="https://raw.githubusercontent.com/sandhiya-s86/sandhiya-s86/output/github-snake-ocean.svg" width="95%" />
 
 </div>
 
